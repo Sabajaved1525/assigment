@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    font-family: sans-serif;
+    width: 100%;
+}
+#box{
+    background-color: rgb(69, 69, 226);
+    color: white;
+    height: 10vh;
+    width: 30vh;
+    
+}
+.heading{
+  
+     color: rgb(214, 28, 28);
+}
+button.First{
+    background-color: green;
+    font-size: 30px;
+    
+}
+h1.f{
+    text-transform:capitalize;
+    text-align: center;
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+}
+#outer{
+    font-size:25px ;
+}
+#inner{
+    font-size:10px ;
+}
